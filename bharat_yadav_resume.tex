@@ -1,0 +1,145 @@
+\documentclass[a4paper,10pt]{article}
+
+\usepackage[a4paper,margin=0.25in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlength{\emergencystretch}{2em}
+\definecolor{heading}{HTML}{20364B}
+\definecolor{sidebar}{HTML}{EDF1F5}
+\hypersetup{pdftitle={Bharat Yadav - Resume},pdfauthor={Bharat Yadav}}
+\urlstyle{same}
+
+\titleformat{\section}{\fontsize{14}{17}\selectfont\bfseries\color{heading}}{}{0pt}{}[\titlerule]
+\titlespacing*{\section}{0pt}{10pt}{6pt}
+\setlist[itemize]{leftmargin=1.05em,label=\textbullet,topsep=2pt,itemsep=5pt,parsep=0pt,partopsep=0pt}
+
+\newcommand{\workEntry}[3]{%
+    \textbf{#1}\hfill #2\par\vspace{3pt}
+    #3\par\vspace{12pt}
+}
+\newcommand{\sidebarItem}[2]{%
+    \textbf{#1}\par
+    #2\par\vspace{7pt}
+}
+
+% The narrow outer margins free space for larger text and internal spacing.
+\newlength{\sidebarwidth}
+\newlength{\mainwidth}
+\newlength{\bodyheight}
+\setlength{\sidebarwidth}{0.32\textwidth}
+\setlength{\mainwidth}{\dimexpr\textwidth-\sidebarwidth-18pt\relax}
+\setlength{\bodyheight}{724pt}
+\setlength{\fboxsep}{10pt}
+
+\begin{document}
+
+% ===================== NAME & SPECIALIZATION =====================
+\begin{center}
+    {\fontsize{27}{31}\selectfont\bfseries Bharat Yadav}\\[5pt]
+    {\fontsize{12.5}{15.5}\selectfont B.Tech CSE Student with specialization in Big Data}
+\end{center}
+\vspace{2pt}
+
+% ===================== LEFT: CONTACT, SKILLS, EDUCATION, LANGUAGES =====================
+\noindent\begin{minipage}[t]{\sidebarwidth}
+\vspace{0pt}
+\colorbox{sidebar}{%
+\begin{minipage}[t][\bodyheight][s]{\dimexpr\sidebarwidth-2\fboxsep\relax}
+\fontsize{11.5}{13.5}\selectfont\raggedright
+\titlespacing*{\section}{0pt}{8pt}{5pt}
+\vspace{0pt}
+\section*{Contact}
+\href{tel:+917011072551}{+91 7011072551}\par\vspace{6pt}
+\href{mailto:yadav.bharatyadav007@gmail.com}{yadav.bharatyadav007@\\gmail.com}\par\vspace{6pt}
+Neemrana, Rajasthan, India\par\vspace{6pt}
+\textbf{LinkedIn}\par
+\href{https://www.linkedin.com/in/bharat-yadav-007bharat/}{bharat-yadav-007bharat}\par\vspace{6pt}
+\textbf{GitHub}\par
+\href{https://github.com/BharatYadav007}{BharatYadav007}
+\vfill
+
+\section*{Skills}
+\sidebarItem{Programming}{Python, TypeScript, JavaScript, C++, C, Bash}
+\sidebarItem{Security}{VAPT, OSINT, web security, digital forensics fundamentals}
+\sidebarItem{Development}{React, Next.js, Node.js, REST APIs, Tailwind CSS, Firebase, OpenCV}
+\sidebarItem{Tools \& Platforms}{Linux, Kali Linux, Git, GitHub}
+\textbf{Core CS}\par
+Data Structures \& Algorithms, Operating Systems, Computer Networks, DBMS
+\vfill
+
+\section*{Education}
+\textbf{NIIT University}\par
+B.Tech in Computer Science and Engineering\par
+Specialization: Big Data\par
+2024 -- 2028\par\vspace{7pt}
+\textbf{National Institute of Open Schooling (NIOS)}\par
+Senior Secondary Certificate (SSC)\par
+2024\par\vspace{7pt}
+\textbf{D.A.V. Public School}\par
+Secondary School Certificate (SSC) / High School\par
+2022
+\vfill
+
+\section*{Languages}
+\textbf{English} -- Fluent\par\vspace{5pt}
+\textbf{Hindi} -- Fluent\par\vspace{5pt}
+\textbf{Japanese} -- Intermediate
+\end{minipage}%
+}
+\end{minipage}\hfill%
+% ===================== RIGHT: ABOUT, WORK, ACHIEVEMENTS, CERTIFICATIONS =====================
+\begin{minipage}[t]{\mainwidth}
+\vspace{10pt}
+\begin{minipage}[t][\bodyheight][s]{\linewidth}
+\fontsize{12.5}{15.5}\selectfont\raggedright
+\vspace{0pt}
+\section*{About Me}
+B.Tech CSE student specializing in Big Data at NIIT University. My experience spans cybersecurity, open-source software, and web development through three Gurugram Police internships and university projects. I have built security tools, contributed to MALSync, and led technical work for university events.
+\vfill
+
+\section*{Projects \& Experience}
+\workEntry{Cyber Warrior Intern -- GPCSSI}{Summers 2024--2026}{%
+Built VAPT and multi-IP OSINT tools; contributing to GPCSSI's public website using React and TypeScript.}
+
+\workEntry{Open Source Contributor -- \href{https://github.com/MALSync/MALSync/commit/293c12c3d7ff81b202267f497b5f33b17e4504a4}{MALSync}}{Apr--May 2026}{%
+Added AniKoto integration, Miruro support, and offline test configuration; PR accepted after review.}
+
+\workEntry{Technical Leadership -- siNUsoid}{2024--2025}{%
+Led fest technology, built the Next.js website, and maintained CMS/APIs; contributed to the CTF backend.}
+
+\workEntry{Event Organisation \& Volunteering}{Apr 2026}{%
+Supported ENTENTE web updates and live streaming; assisted event operations at the Doctoral Symposium.}
+
+\workEntry{Face Recognition System}{Python / OpenCV}{%
+Built real-time face recognition from camera input using OpenCV and CSV storage for identity matching.}
+\vfill
+
+\section*{Achievements}
+\begin{itemize}
+    \item \textbf{2nd Place}, HackM coding competition (Mar 2025).
+    \item \textbf{6th in India}, OffSec's The Gauntlet -- Arctic Howl.
+    \item \textbf{Regional qualifier}, Scaler National Coding League 2024.
+    \item \textbf{GPCSSI 2025:} Recommendation and appreciation.
+\end{itemize}
+\vfill
+
+\section*{Certifications}
+\begin{itemize}
+    \item \textbf{Cisco Networking Basics} -- Mar 2026.
+    \item \textbf{Advent of Cyber 2025} -- TryHackMe; Side Quests.
+    \item \textbf{Ethical Hacking} -- Udemy (Oct 2020).
+    \item \textbf{AI Aware} -- Intel / CBSE / Digital India (Jan 2022).
+\end{itemize}
+\end{minipage}
+\end{minipage}
+
+\end{document}
